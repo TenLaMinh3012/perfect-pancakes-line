@@ -3,7 +3,7 @@
 import os
 
 PARTS = [
-    "Stir 200g flour, 1 tsp baking soda, 1 tbsp sugar and salt into 300ml buttermilk with 1 egg, rest 10 minutes, fry on medium-low until bubbles pop, flip once, rest on a rack, never a plate.",
+    "Mix 1 cup flour, 2 tsp baking powder, 1 tbsp sugar, salt, 3/4 cup buttermilk and 1 egg, rest 10 min, cook on medium-low till bubbles burst, flip once; fold in whipped egg white for height.",
 ]
 
 
